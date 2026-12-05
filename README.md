@@ -8,6 +8,10 @@ This repository is the public engineering showcase. It contains the grading code
 
 ![tests](https://github.com/jalex929/foxcs-showcase/actions/workflows/tests.yml/badge.svg)
 
+![Mockup of the FoxCS teacher release check for Lesson 3.2, Return values: 8 results, 3 ready, 4 needing review and 1 blocked, so Push to gradebook stays locked. Each row shows a codename, score, status and the reason, such as an evidence quote that is not in the submission.](docs/images/release-check-mockup.webp)
+
+_Mockup of the release check, drawn from the synthetic batch in [examples/release-check](examples/release-check/report/release_report.md). The codenames are invented; no student data is in this repository._
+
 ## Start here: a five-minute tour
 
 1. **[The approach](#the-approach-three-layers-each-doing-what-it-is-reliable-at)**: three layers and how a result reaches a student.
